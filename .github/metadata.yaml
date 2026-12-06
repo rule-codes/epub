@@ -1,0 +1,9 @@
+# .github/metadata.yaml
+description: "The EPUB namespace that the EPUB packages share."
+topics:
+  - compositions
+  - epub
+homepage: "https://rule.codes"
+readme:
+  family: E
+layer: compositions
