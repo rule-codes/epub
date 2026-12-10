@@ -1,1 +1,1 @@
-public typealias EPUB = ElectronicPublication
+public typealias EPUB = `Electronic Publication`
