@@ -1,1 +1,1 @@
-public enum `Electronic Publication` {}
+public typealias `Electronic Publication` = EPUB
